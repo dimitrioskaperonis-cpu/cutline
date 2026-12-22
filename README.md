@@ -39,7 +39,7 @@ Cutline is free to use. If you find it helpful and want to support its developme
 
 - [Support via PayPal](https://paypal.me//dimitrioskaper)
 
----
+---![Downloads](https://img.shields.io/github/downloads/dimitrioskaperonis-cpu/cutline/total?style=flat-square)
 
 ## 📄 License & Third-Party Notices / Άδεια Χρήσης
 

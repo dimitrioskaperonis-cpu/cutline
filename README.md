@@ -42,8 +42,8 @@ Cutline is free to use. If you find it helpful and want to support its developme
 
 ![Downloads](https://img.shields.io/github/downloads/dimitrioskaperonis-cpu/cutline/total?style=flat-square)
 
-## 📄 License & Third-Party Notices / Άδεια Χρήσης
+## 📄 License & Third_Party_Notices.txt / Άδεια Χρήσης
 
 Cutline is proprietary freeware distributed exclusively as compiled installers via this repository's Releases. Unauthorized redistribution, rebranding, or modification is not permitted.
 
-Third-party open-source components (such as FFmpeg and related libraries) remain subject to their respective licenses. See `THIRD_PARTY_LICENSES.txt` for details.
+Third-party open-source components (such as FFmpeg and related libraries) remain subject to their respective licenses. See `THIRD_PARTY_NOTICES.txt.txt` for details.

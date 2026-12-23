@@ -31,15 +31,16 @@ Download the latest Windows installer (`Cutline-Setup.exe`) from the [**Releases
 - **OS:** Windows 10 / 11 (64-bit)
 - **GPU:** Hardware encoding requires a compatible NVIDIA, AMD, or Intel GPU (with up-to-date drivers).
 
----
 
-## ❤️ Support / Υποστήριξη
+ ❤️ Support / Υποστήριξη
 
 Cutline is free to use. If you find it helpful and want to support its development:
 
 - [Support via PayPal](https://paypal.me//dimitrioskaper)
 
----![Downloads](https://img.shields.io/github/downloads/dimitrioskaperonis-cpu/cutline/total?style=flat-square)
+*(All donations are completely optional and do not unlock any extra features. A gentle reminder may appear after every 10 exported videos, which you can simply dismiss/skip and continue using Cutline without any limitations.)*
+
+![Downloads](https://img.shields.io/github/downloads/dimitrioskaperonis-cpu/cutline/total?style=flat-square)
 
 ## 📄 License & Third-Party Notices / Άδεια Χρήσης
 

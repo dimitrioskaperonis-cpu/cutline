@@ -1,0 +1,15 @@
+Third-Party Notices for Cutline
+===============================
+
+This software uses the following third-party open-source component:
+
+1. FFmpeg
+- License: GNU Lesser General Public License v3.0 (LGPL v3)
+- Source / Build: https://github.com/BtbN/FFmpeg-Builds (win64-lgpl)
+- Official Website: https://ffmpeg.org/
+- License Text: https://www.gnu.org/licenses/lgpl-3.0.html
+
+Cutline uses a dynamically linked LGPL build of FFmpeg without GPL or non-free
+components (such as libx264 or libx265). Hardware video encoding is handled
+exclusively through GPU/OS encoders (NVIDIA NVENC, AMD AMF, Intel Quick Sync,
+and Windows Media Foundation).
